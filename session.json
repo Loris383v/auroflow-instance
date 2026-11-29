@@ -1,0 +1,16 @@
+{
+  "run_id": "46301987459",
+  "schema_version": 3,
+  "vm": {
+    "vcpus": 4,
+    "memory_mib": 13824,
+    "disk_virtual_bytes": 68719476736,
+    "cpu_model": "Intel(R) Xeon(R) 6973P-C",
+    "acceleration": "kvm",
+    "machine": "q35-10.0",
+    "firmware": "UEFI / OVMF",
+    "tpm": "TPM 2.0",
+    "image_source": "reference"
+  },
+  "encrypted_endpoint": "s75VzCRn5kNIWp3fKPwFNKoXYaJ+2icuojaZXugMqWjfS2bxpVX0SXCrd26tSGvOK92nGrhlWylB7Cc2llirQ0aqTpgO/ighwfRbsHdtaKryN3sgBBpTAwXHZ11Std3JgcoaGdhfDebHVY1FFWadc+atzWsSfO5ywiG/up3w/iRn3u6p9vGycssrlfGW3vHlpxFRtTb+szTaZQ=="
+}
